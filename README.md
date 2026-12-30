@@ -5,7 +5,7 @@
 🚀 **Cyber Security Trainee** — PSEB Digital Forensic & Cyber Security Bootcamp (`PSEB-CYBER-LHR-01`, Trainee ID: `TRN-2026-001955`)  
 🔍 **Focus:** Responsible Vulnerability Disclosure, Network Auditing, SIEM/EDR Monitoring & Security Tooling  
 
-🌐 **Portfolio:** [ahmadbuttvu.me](https://ahmadbuttvu.me) · [ahmadbuttvu.tech](https://ahmadbuttvu.tech)  
+🌐 **Portfolio:** [ahmadbuttvu.me](https://ahmadbuttvu.me)  
 📫 **Contact:** `ahmadbuttvu@protonmail.com` | `ahmadbuttvu@gmail.com`
 
 ---
